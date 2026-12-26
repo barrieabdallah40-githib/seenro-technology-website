@@ -1,18 +1,27 @@
 # SEENRO Technology website
 
-Public website for SEENRO Technology, an independent technology company based in Sierra Leone. The company is building practical software, digital systems and backend infrastructure, with a long-term ambition to develop broader cloud and digital infrastructure services for businesses, institutions, developers and individuals.
+Public website for SEENRO Technology, an independent technology company based in Sierra Leone.
 
-## Website pages
+## Stack
 
-- `index.html` — Company homepage
-- `solutions.html` — Technology solutions and areas of focus
-- `about.html` — Company mission and vision
-- `core.html` — SEENRO Core
-- `security-ai.html` — Security and AI
-- `contact.html` — Contact information
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
 
 ## Development
 
-This is a static HTML and CSS website.
+```bash
+npm install
+npm run dev
+```
 
-Review changes locally before committing or deploying them. Do not publish claims about planned services as if they are already available.
+Before deployment, run:
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+SEENRO Core and SEENRO Studio are under development. Do not describe planned or unreleased products as publicly available.
