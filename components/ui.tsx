@@ -2,7 +2,12 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
-  return <p className="mb-5 text-[11px] font-bold uppercase tracking-[0.22em] text-mint">{children}</p>;
+  return (
+    <p className="mb-5 inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-[#087c54]">
+      <span className="h-1.5 w-1.5 rounded-full bg-[#087c54]" />
+      {children}
+    </p>
+  );
 }
 
 export function PageHero({
@@ -17,12 +22,18 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:px-6 sm:pb-20 sm:pt-20 lg:px-8 lg:pb-24 lg:pt-24">
-      <div className="max-w-4xl">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h1 className="text-[clamp(2.7rem,11vw,6.5rem)] font-black leading-[0.94] tracking-[-0.065em] text-paper">{title}</h1>
-        <p className="mt-7 max-w-3xl text-lg leading-8 text-[#a5b9af] sm:text-xl sm:leading-9">{lead}</p>
-        {children}
+    <section className="relative overflow-hidden border-b border-[#edf1ed] bg-gradient-to-br from-white via-white to-[#f0f7f2]">
+      <div className="mx-auto max-w-7xl px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-24 lg:px-10 lg:pb-28 lg:pt-28">
+        <div className="max-w-5xl">
+          <Eyebrow>{eyebrow}</Eyebrow>
+          <h1 className="max-w-5xl text-[clamp(2.8rem,8vw,6.7rem)] font-black leading-[0.98] tracking-[-0.065em] text-[#14251e]">
+            {title}
+          </h1>
+          <p className="mt-8 max-w-3xl text-lg leading-8 text-[#63736a] sm:text-xl sm:leading-9">
+            {lead}
+          </p>
+          {children ? <div className="mt-9">{children}</div> : null}
+        </div>
       </div>
     </section>
   );
@@ -38,16 +49,24 @@ export function Card({
   className?: string;
 }) {
   return (
-    <article className={`rounded-2xl border border-white/[0.10] bg-gradient-to-br from-[#10271f]/95 to-[#091510]/95 p-6 ${className}`}>
-      <h3 className="text-lg font-bold tracking-[-0.02em] text-paper">{title}</h3>
-      <div className="mt-3 text-[15px] leading-7 text-[#a5b9af]">{children}</div>
+    <article
+      className={`group rounded-2xl border border-[#e4ebe6] bg-white p-6 shadow-[0_8px_30px_rgba(20,48,35,0.04)] transition duration-300 hover:-translate-y-1 hover:border-[#b9d9c6] hover:shadow-[0_18px_42px_rgba(20,48,35,0.09)] sm:p-8 ${className}`}
+    >
+      <div className="mb-5 h-1 w-10 rounded-full bg-[#087c54] transition-all duration-300 group-hover:w-16" />
+      <h3 className="text-xl font-bold tracking-[-0.035em] text-[#14251e]">
+        {title}
+      </h3>
+      <div className="mt-4 text-[15px] leading-8 text-[#63736a]">
+        {children}
+      </div>
     </article>
   );
 }
 
 export function StatusBadge({ children }: { children: ReactNode }) {
   return (
-    <span className="inline-flex rounded-full border border-mint/25 bg-mint/[0.08] px-3 py-1 text-xs font-bold text-mint">
+    <span className="inline-flex items-center gap-2 rounded-full border border-[#cce6d6] bg-[#edf7f0] px-3.5 py-1.5 text-xs font-bold text-[#087c54]">
+      <span className="h-1.5 w-1.5 rounded-full bg-[#159b69]" />
       {children}
     </span>
   );
@@ -65,10 +84,10 @@ export function ActionLink({
   return (
     <Link
       href={href}
-      className={`inline-flex min-h-12 items-center justify-center rounded-xl px-5 py-3 text-sm font-bold transition ${
+      className={`inline-flex min-h-12 items-center justify-center rounded-xl px-6 py-3 text-sm font-bold transition duration-200 ${
         secondary
-          ? "border border-white/[0.14] bg-white/[0.025] text-paper hover:border-mint/50 hover:text-mint"
-          : "border border-mint bg-mint text-[#06251a] hover:bg-[#70e8b8]"
+          ? "border border-[#dce7df] bg-white text-[#14251e] hover:border-[#9cc9ad] hover:bg-[#f5faf6] hover:text-[#087c54]"
+          : "border border-[#087c54] bg-[#087c54] text-white shadow-[0_8px_20px_rgba(8,124,84,0.16)] hover:-translate-y-0.5 hover:border-[#075b40] hover:bg-[#075b40]"
       }`}
     >
       {children}

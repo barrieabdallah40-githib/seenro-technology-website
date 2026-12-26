@@ -2,26 +2,54 @@ import Link from "next/link";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-white/[0.08]">
-      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:px-6 md:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
+    <footer className="border-t border-[#e5ece7] bg-[#f7f9f7]">
+      <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 md:grid-cols-[1.6fr_1fr_1fr] lg:px-10 lg:py-20">
         <div>
-          <Link href="/" className="text-sm font-black tracking-[0.18em] text-paper">SEENRO<span className="ml-2 text-[9px] tracking-[0.28em] text-[#a5b9af]">TECHNOLOGY</span></Link>
-          <p className="mt-4 max-w-sm text-sm leading-7 text-[#9fb1a7]">Independent technology, built for practical and foundational use.</p>
+          <Link href="/" className="inline-block">
+            <span className="block text-2xl font-black tracking-[-0.075em] text-[#14251e]">
+              SEENRO<span className="text-[#087c54]">.</span>
+            </span>
+            <span className="mt-0.5 block text-[9px] font-bold tracking-[0.34em] text-[#718078]">
+              TECHNOLOGY
+            </span>
+          </Link>
+          <p className="mt-6 max-w-md text-[15px] leading-8 text-[#63736a]">
+            Building technology that makes digital innovation more accessible
+            and empowers people and organisations to shape their own digital
+            future.
+          </p>
+          <p className="mt-5 text-sm font-semibold text-[#087c54]">
+            Foundations, not patchwork.
+          </p>
         </div>
-        <nav aria-label="Footer navigation" className="grid content-start gap-2 text-sm">
-          <Link className="text-[#b4c5bd] hover:text-mint" href="/about">About</Link>
-          <Link className="text-[#b4c5bd] hover:text-mint" href="/solutions">Solutions</Link>
-          <Link className="text-[#b4c5bd] hover:text-mint" href="/contact">Contact</Link>
+
+        <nav aria-label="Footer navigation" className="grid content-start gap-4 text-sm">
+          <h2 className="mb-2 text-xs font-bold uppercase tracking-[0.16em] text-[#14251e]">
+            Explore
+          </h2>
+          <Link className="text-[#63736a] transition hover:text-[#087c54]" href="/solutions">Solutions</Link>
+          <Link className="text-[#63736a] transition hover:text-[#087c54]" href="/core">SEENRO Core</Link>
+          <Link className="text-[#63736a] transition hover:text-[#087c54]" href="/security-ai">Security &amp; AI</Link>
+          <Link className="text-[#63736a] transition hover:text-[#087c54]" href="/about">About SEENRO</Link>
+          <Link className="text-[#63736a] transition hover:text-[#087c54]" href="/contact">Contact</Link>
+          <Link className="text-[#63736a] transition hover:text-[#087c54]" href="/faq">Frequently Asked Questions</Link>
         </nav>
-        <div className="text-sm leading-7 text-[#9fb1a7]">
-          <p className="font-semibold text-paper">ABDALLAH BARRIE</p>
-          <p>Founder &amp; CEO</p>
-          <p className="mt-3">Sierra Leone</p>
+
+        <div className="text-sm leading-7">
+          <h2 className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-[#14251e]">
+            Company
+          </h2>
+          <p className="font-bold tracking-wide text-[#14251e]">ABDALLAH BARRIE</p>
+          <p className="text-[#63736a]">Founder &amp; CEO</p>
+          <p className="mt-4 text-[#63736a]">Sierra Leone</p>
         </div>
       </div>
-      <div className="mx-auto flex max-w-6xl flex-col gap-2 border-t border-white/[0.08] px-5 py-5 text-xs text-[#82958b] sm:px-6 md:flex-row md:justify-between lg:px-8">
-        <span>© 2026 SEENRO Technology</span>
-        <span>Building with clarity and care</span>
+
+      <div className="border-t border-[#e5ece7]">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-6 text-xs text-[#718078] sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
+          <span>© {new Date().getFullYear()} SEENRO Technology. All rights reserved.</span>
+          <span>Building with clarity, independence and care.</span>
+        </div>
       </div>
     </footer>
   );
