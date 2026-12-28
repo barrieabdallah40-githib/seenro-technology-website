@@ -1,6 +1,15 @@
 import "./seenro-home.css";
 import SeenroMotion from "@/components/seenro-motion";
 
+export const metadata: import("next").Metadata = {
+  title: "SEENRO | Building the Foundations of a Digital Future",
+  description:
+    "SEENRO Technology is building foundational cloud infrastructure, developer tools and AI-powered digital products to make technology more accessible across Africa.",
+  alternates: {
+    canonical: "/",
+  },
+};
+
 const principles = [
   {
     number: "01",
@@ -239,7 +248,27 @@ export default function Home() {
               </div>
 
               <div className="seenro-product-art">
-                <img src="/seenro-symbol.png" alt="" />
+                <svg viewBox="0 0 320 180" role="img" aria-label={product.name + " preview"} className="seenro-product-visual">
+                  {product.number === "01" ? (
+                    <g fill="none" stroke="currentColor" strokeWidth="2">
+                      <rect x="35" y="25" width="250" height="130" rx="12" />
+                      <path d="M35 55h250" />
+                      <circle cx="53" cy="40" r="3" fill="currentColor" />
+                      <circle cx="66" cy="40" r="3" fill="currentColor" />
+                      <path d="m65 83 12 10-12 10M88 103h65M65 125h105" />
+                    </g>
+                  ) : (
+                    <g fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M75 90h75M150 90l45-42M150 90l45 42" />
+                      <rect x="25" y="68" width="50" height="44" rx="8" />
+                      <rect x="195" y="25" width="90" height="38" rx="8" />
+                      <rect x="195" y="117" width="90" height="38" rx="8" />
+                      <circle cx="50" cy="90" r="5" fill="currentColor" />
+                      <circle cx="215" cy="44" r="5" fill="currentColor" />
+                      <circle cx="215" cy="136" r="5" fill="currentColor" />
+                    </g>
+                  )}
+                </svg>
               </div>
 
               <h3>{product.name}</h3>
@@ -287,7 +316,7 @@ export default function Home() {
           the tools and freedom to create something meaningful.
         </p>
 
-        <a href="mailto:hello@seenrotech.com" className="seenro-button">
+        <a href="mailto:barrievhernor879@gmail.com" className="seenro-button">
           Get in touch ↗
         </a>
       </section>

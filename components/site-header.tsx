@@ -36,7 +36,7 @@ export function SiteHeader() {
           />
           <div>
             <span className="block text-[22px] font-black leading-none tracking-[-0.075em] text-[#14251e]">
-              SEENRO<span className="text-[#087c54]">.</span>
+              SEENRO<span className="text-[#1479ed]">.</span>
             </span>
             <span className="mt-1 block text-[8px] font-bold tracking-[0.34em] text-[#718078]">
               TECHNOLOGY

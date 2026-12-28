@@ -989,3 +989,30 @@
     75% { transform: translate(-38px,24px) rotate(270deg) scale(1.08); }
   }
 }
+
+
+/* SEENRO PRODUCT SVG VISUALS */
+.seenro-product-art .seenro-product-visual {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(88%, 320px);
+  height: auto;
+  max-height: 150px;
+  color: #8bc8ff;
+  filter: drop-shadow(0 8px 18px rgba(20,121,237,.2));
+  animation: none !important;
+}
+
+@media (max-width: 600px) {
+  .seenro-philosophy {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .seenro-pillar {
+    padding: 22px 18px;
+    border-right: 0;
+    border-bottom: 1px solid #e5ecf5;
+  }
+}

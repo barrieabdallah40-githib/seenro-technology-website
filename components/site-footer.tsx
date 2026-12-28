@@ -15,7 +15,7 @@ export function SiteFooter() {
             />
             <div>
               <span className="block text-2xl font-black leading-none tracking-[-0.075em] text-[#14251e]">
-                SEENRO<span className="text-[#087c54]">.</span>
+                SEENRO<span className="text-[#1479ed]">.</span>
               </span>
               <span className="mt-1 block text-[9px] font-bold tracking-[0.34em] text-[#718078]">
                 TECHNOLOGY
@@ -51,6 +51,12 @@ export function SiteFooter() {
           <p className="font-bold tracking-wide text-[#14251e]">ABDALLAH BARRIE</p>
           <p className="text-[#63736a]">Founder &amp; CEO</p>
           <p className="mt-4 text-[#63736a]">Sierra Leone</p>
+          <a
+            href="mailto:barrievhernor879@gmail.com"
+            className="mt-2 inline-block text-sm font-medium text-[#1479ed] transition-colors hover:text-[#0d5fbd]"
+          >
+            barrievhernor879@gmail.com
+          </a>
         </div>
       </div>
 
