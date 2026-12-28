@@ -5,13 +5,22 @@ export function SiteFooter() {
     <footer className="border-t border-[#e5ece7] bg-[#f7f9f7]">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 md:grid-cols-[1.6fr_1fr_1fr] lg:px-10 lg:py-20">
         <div>
-          <Link href="/" className="inline-block">
-            <span className="block text-2xl font-black tracking-[-0.075em] text-[#14251e]">
-              SEENRO<span className="text-[#087c54]">.</span>
-            </span>
-            <span className="mt-0.5 block text-[9px] font-bold tracking-[0.34em] text-[#718078]">
-              TECHNOLOGY
-            </span>
+          <Link href="/" className="inline-flex items-center gap-3">
+            <img
+              src="/seenro-symbol.png"
+              alt="SEENRO Technology logo"
+              width={44}
+              height={44}
+              className="h-11 w-11 shrink-0 rounded-xl border border-[#dce6df] object-cover shadow-xs"
+            />
+            <div>
+              <span className="block text-2xl font-black leading-none tracking-[-0.075em] text-[#14251e]">
+                SEENRO<span className="text-[#087c54]">.</span>
+              </span>
+              <span className="mt-1 block text-[9px] font-bold tracking-[0.34em] text-[#718078]">
+                TECHNOLOGY
+              </span>
+            </div>
           </Link>
           <p className="mt-6 max-w-md text-[15px] leading-8 text-[#63736a]">
             Building technology that makes digital innovation more accessible

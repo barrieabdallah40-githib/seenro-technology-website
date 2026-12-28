@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512">
+  <title>SEENRO Brand Symbol</title>
+  <rect width="512" height="512" rx="112" fill="#087C54"/>
+  <path transform="translate(-25.6 -25.6) scale(1.1)"
+    d="M368 112H210
+       C145 112 112 148 112 198
+       C112 242 140 265 195 282
+       L317 318
+       C372 334 400 358 400 402
+       C400 450 365 480 300 480
+       H144"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="64"
+    stroke-linecap="square"
+    stroke-linejoin="round"/>
+</svg>

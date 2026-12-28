@@ -20,19 +20,28 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#e8eee9] bg-white/95 backdrop-blur-xl">
-      <div className="mx-auto flex min-h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto flex min-h-[104px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
         <Link
           href="/"
-          className="group shrink-0"
+          className="group flex shrink-0 items-center gap-3"
           aria-label="SEENRO Technology home"
           onClick={() => setOpen(false)}
         >
-          <span className="block text-[22px] font-black tracking-[-0.075em] text-[#14251e]">
-            SEENRO<span className="text-[#087c54]">.</span>
-          </span>
-          <span className="mt-0.5 block text-[8px] font-bold tracking-[0.34em] text-[#718078]">
-            TECHNOLOGY
-          </span>
+          <img
+            src="/seenro-symbol.png"
+            alt="SEENRO Technology logo"
+            width={64}
+            height={64}
+            className="h-16 w-16 shrink-0 object-contain"
+          />
+          <div>
+            <span className="block text-[22px] font-black leading-none tracking-[-0.075em] text-[#14251e]">
+              SEENRO<span className="text-[#087c54]">.</span>
+            </span>
+            <span className="mt-1 block text-[8px] font-bold tracking-[0.34em] text-[#718078]">
+              TECHNOLOGY
+            </span>
+          </div>
         </Link>
 
         <button
@@ -52,7 +61,7 @@ export function SiteHeader() {
         <nav
           id="main-navigation"
           aria-label="Main navigation"
-          className={`${open ? "flex" : "hidden"} absolute left-0 top-[76px] w-full flex-col gap-1 border-b border-[#e8eee9] bg-white px-5 py-5 shadow-lg md:static md:flex md:w-auto md:flex-row md:items-center md:gap-1 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}
+          className={`${open ? "flex" : "hidden"} absolute left-0 top-[104px] w-full flex-col gap-1 border-b border-[#e8eee9] bg-white px-5 py-5 shadow-lg md:static md:flex md:w-auto md:flex-row md:items-center md:gap-1 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}
         >
           {links.map((link) => {
             const active = pathname === link.href;

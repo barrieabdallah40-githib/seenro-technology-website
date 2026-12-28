@@ -36,7 +36,7 @@ export default function FaqPage() {
           <>
             Questions?
             <br />
-            <span className="text-[#087c54]">We've got answers.</span>
+            <span className="text-[#087c54]">We&apos;ve got answers.</span>
           </>
         }
         lead="Learn more about SEENRO Technology, what we are building, who we serve and how you can be part of our journey."

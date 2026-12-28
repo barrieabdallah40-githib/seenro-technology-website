@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import {
   ActionLink,
   Card,
@@ -247,7 +246,7 @@ export default function CorePage() {
             Foundations, not unnecessary complexity.
           </h2>
           <p className="mt-6 text-lg leading-8 text-[#63736a]">
-            The platform's direction is shaped by a simple belief: builders
+            The platform&apos;s direction is shaped by a simple belief: builders
             should have access to strong technology foundations while
             maintaining meaningful control over what they create.
           </p>
@@ -277,7 +276,7 @@ export default function CorePage() {
             </h2>
             <p className="mt-7 text-lg leading-8 text-[#c0d1c7]">
               We are beginning in Sierra Leone with a wider ambition to
-              contribute to Africa's technology ecosystem and make the
+              contribute to Africa&apos;s technology ecosystem and make the
               foundations of digital innovation more accessible.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">

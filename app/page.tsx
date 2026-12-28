@@ -1,367 +1,296 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-import {
-  ActionLink,
-  Card,
-  Eyebrow,
-  StatusBadge,
-} from "@/components/ui";
-
-export const metadata: Metadata = {
-  title: "Building Technology for Africa's Digital Future",
-  description:
-    "SEENRO is building foundational technology and digital tools to make innovation more accessible and accelerate Africa's digital transformation.",
-  alternates: {
-    canonical: '/',
-  },
-  openGraph: {
-    type: "website",
-    siteName: "SEENRO Technology",
-    title: "Building Technology for Africa's Digital Future",
-    description:
-      "SEENRO is building foundational technology and digital tools to make innovation more accessible and accelerate Africa's digital transformation.",
-    url: '/',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=85',
-        width: 1200,
-        height: 630,
-        alt: "Contemporary architecture representing the foundations of future technology",
-      },
-    ],
-  },
-};
-
-const audiences = [
-  {
-    number: "01",
-    title: "Individuals & creators",
-    description:
-      "Make technology more accessible so people can turn ideas into useful digital experiences and opportunities.",
-  },
-  {
-    number: "02",
-    title: "Developers & startups",
-    description:
-      "Build on stronger foundations, reduce unnecessary complexity and focus on creating products that matter.",
-  },
-  {
-    number: "03",
-    title: "Businesses",
-    description:
-      "Adopt digital tools, modernise operations and build more effective ways to serve customers.",
-  },
-  {
-    number: "04",
-    title: "Institutions",
-    description:
-      "Explore practical technology foundations that support digital services, innovation and long-term capability.",
-  },
-];
+import "./seenro-home.css";
+import SeenroMotion from "@/components/seenro-motion";
 
 const principles = [
   {
-    title: "Accessibility",
+    number: "01",
+    title: "Build",
     description:
-      "Technology should be easier to understand, access and use, regardless of where someone starts.",
+      "Access foundational technology and intelligent tools to transform ideas into real digital products.",
   },
   {
-    title: "Independence",
+    number: "02",
+    title: "Ship",
     description:
-      "People and organisations should have greater ownership and control over their digital systems and data.",
+      "Move from development to deployment with the infrastructure needed to bring products to life.",
   },
   {
-    title: "Strong foundations",
+    number: "03",
+    title: "Own",
     description:
-      "Reliable infrastructure and thoughtful engineering should come before unnecessary complexity.",
+      "Create digital products, assets and systems that you can truly call your own.",
+  },
+  {
+    number: "04",
+    title: "Control",
+    description:
+      "Maintain control over your applications, infrastructure, data and digital operations.",
   },
 ];
 
-export default function HomePage() {
+const products = [
+  {
+    number: "01",
+    symbol: "C",
+    name: "SEENRO Core",
+    category: "CLOUD INFRASTRUCTURE",
+    description:
+      "Foundational backend infrastructure and developer tools to build, power and manage modern digital applications.",
+  },
+  {
+    number: "02",
+    symbol: "S",
+    name: "SEENRO Studio",
+    category: "INTELLIGENT DEVELOPMENT",
+    description:
+      "An AI-powered building environment designed to help people turn ideas into websites, applications and digital products.",
+  },
+];
+
+export default function Home() {
   return (
-    <main>
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-[#f5f9f6]">
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[540px] w-[540px] rounded-full bg-[#dcefe3] opacity-70 blur-3xl" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-10 lg:pb-28 lg:pt-24">
-          <div>
-            <Eyebrow>Technology for a more connected future</Eyebrow>
-
-            <h1 className="max-w-3xl text-[clamp(3.2rem,8vw,6.6rem)] font-black leading-[0.94] tracking-[-0.075em] text-[#14251e]">
-              Building the foundations of{" "}
-              <span className="text-[#087c54]">what comes next.</span>
-            </h1>
-
-            <p className="mt-8 max-w-xl text-lg leading-8 text-[#63736a] sm:text-xl sm:leading-9">
-              We are making technology more accessible, empowering people to
-              build independently and helping accelerate Africa&apos;s digital
-              transformation.
-            </p>
-
-            <div className="mt-9 flex flex-wrap gap-3">
-              <ActionLink href="/solutions">Explore our solutions</ActionLink>
-              <ActionLink href="/about" secondary>
-                Discover SEENRO
-              </ActionLink>
-            </div>
-
-            <div className="mt-12 flex items-center gap-3 border-t border-[#dfe9e2] pt-6">
-              <span className="h-2 w-2 rounded-full bg-[#087c54]" />
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#63736a]">
-                Independent technology. African roots. Global ambition.
-              </p>
-            </div>
+    <div className="seenro-home">
+      <SeenroMotion />
+<section className="seenro-hero" id="home">
+        <div className="seenro-hero-content">
+          <div className="seenro-eyebrow">
+            <span className="seenro-status" />
+            BUILDING THE FOUNDATIONS OF A DIGITAL FUTURE
           </div>
 
-          <div className="relative">
-            <div className="overflow-hidden rounded-[2rem] border border-white bg-white p-2 shadow-[0_30px_80px_rgba(22,61,39,0.13)]">
-              <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85"
-                alt="Contemporary architecture representing the foundations of future technology"
-                className="h-[350px] w-full rounded-[1.5rem] object-cover sm:h-[460px] lg:h-[540px]"
-                fetchPriority="high"
-                decoding="async"
-              />
-            </div>
+          <h1>
+            Build without
+            <br />
+            limits. <span className="seenro-blue">Own your</span>
+            <br />
+            digital future.
+          </h1>
 
-            <div className="absolute -bottom-7 left-3 max-w-[260px] rounded-2xl border border-[#e4ebe6] bg-white p-5 shadow-xl sm:-left-7 sm:p-6">
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#087c54]">
-                Our philosophy
-              </p>
-              <p className="mt-2 text-xl font-bold tracking-tight text-[#14251e]">
-                Foundations, not patchwork.
-              </p>
-              <p className="mt-2 text-sm leading-6 text-[#63736a]">
-                Build on what matters. Create without unnecessary limits.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* INTRODUCTION */}
-      <section className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-10 lg:py-32">
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div>
-            <Eyebrow>Why we exist</Eyebrow>
-            <h2 className="max-w-md text-4xl font-black leading-tight tracking-[-0.06em] text-[#14251e] sm:text-5xl">
-              Technology should create possibilities, not barriers.
-            </h2>
-          </div>
-          <div>
-            <p className="text-xl leading-9 text-[#52635a]">
-              Across Africa, people and organisations have ideas worth
-              building. But access to the right technology, infrastructure
-              and practical digital capabilities can remain a barrier.
-            </p>
-            <p className="mt-6 text-base leading-8 text-[#718078]">
-              SEENRO exists to help change that. We are building technology
-              foundations and digital tools that help people create, adopt
-              and manage digital solutions with greater independence.
-            </p>
-            <Link
-              href="/about"
-              className="mt-8 inline-flex items-center gap-3 text-sm font-bold text-[#087c54] hover:gap-4"
-            >
-              Learn about our mission <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* IMAGE / MISSION */}
-      <section className="bg-[#f5f8f5]">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:gap-20 lg:px-10 lg:py-28">
-          <div className="overflow-hidden rounded-[1.75rem]">
-            <img
-              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85"
-              alt="Electronic technology components and circuit board"
-              className="h-[320px] w-full object-cover sm:h-[440px]"
-              loading="lazy"
-            />
-          </div>
-          <div>
-            <Eyebrow>Our direction</Eyebrow>
-            <h2 className="text-4xl font-black leading-tight tracking-[-0.06em] text-[#14251e] sm:text-5xl">
-              A stronger digital foundation for Africa.
-            </h2>
-            <p className="mt-7 text-base leading-8 text-[#63736a]">
-              Digital transformation requires more than individual
-              applications. It needs accessible infrastructure, capable
-              builders, useful tools and organisations that can confidently
-              operate their own digital systems.
-            </p>
-            <p className="mt-5 text-base leading-8 text-[#63736a]">
-              Our ambition is to contribute to those foundations, beginning
-              in Sierra Leone and looking toward the wider African continent.
-            </p>
-            <div className="mt-8">
-              <ActionLink href="/solutions">See what we are building</ActionLink>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* WHO WE EMPOWER */}
-      <section className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-10 lg:py-32">
-        <div className="max-w-2xl">
-          <Eyebrow>Who we empower</Eyebrow>
-          <h2 className="text-4xl font-black tracking-[-0.06em] text-[#14251e] sm:text-5xl">
-            More people should be able to build with technology.
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-[#63736a]">
-            We want to make digital capabilities more accessible across the
-            people and organisations shaping Africa&apos;s future.
+          <p className="seenro-hero-description">
+            The technology, infrastructure and intelligent tools
+            empowering people and organizations to build, launch
+            and control their digital future.
           </p>
+
+          <div className="seenro-actions">
+            <a href="#products" className="seenro-button">
+              Discover what we&apos;re building ↗
+            </a>
+
+            <a href="#vision" className="seenro-secondary">
+              Explore our vision ↓
+            </a>
+          </div>
+
+          <div className="seenro-hero-footnote">
+            INDEPENDENCE <span>·</span> INNOVATION
+            <span>·</span> OWNERSHIP <span>·</span> CONTROL
+          </div>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {audiences.map((item) => (
-            <article
-              key={item.number}
-              className="rounded-2xl border border-[#e4ebe6] bg-white p-6 transition hover:-translate-y-1 hover:shadow-xl sm:p-7"
-            >
-              <span className="text-xs font-bold tracking-[0.16em] text-[#087c54]">
-                {item.number}
-              </span>
-              <h3 className="mt-8 text-xl font-bold tracking-tight text-[#14251e]">
-                {item.title}
-              </h3>
-              <p className="mt-4 text-sm leading-7 text-[#718078]">
-                {item.description}
-              </p>
+        <div className="seenro-hero-scene" aria-hidden="true">
+          <div className="seenro-scene-glow" />
+          <div className="seenro-scene-ring seenro-ring-one" />
+          <div className="seenro-scene-ring seenro-ring-two" />
+          <div className="seenro-scene-ring seenro-ring-three" />
+          <div className="seenro-scene-core">
+            <img src="/seenro-symbol.png" alt="" />
+          </div>
+
+          <div className="seenro-scene-card seenro-card-top">
+            <small>SEENRO CLOUD</small>
+            <strong>Infrastructure</strong>
+            <span className="seenro-card-indicator">● Systems layer</span>
+          </div>
+
+          <div className="seenro-scene-card seenro-card-left">
+            <small>DEVELOPMENT</small>
+            <strong>Build. Create.</strong>
+            <span className="seenro-card-lines" />
+          </div>
+
+          <div className="seenro-scene-card seenro-card-right">
+            <small>DIGITAL OWNERSHIP</small>
+            <strong>Your systems.</strong>
+            <span className="seenro-card-indicator">● Independent by design</span>
+          </div>
+
+          <div className="seenro-scene-node seenro-node-one" />
+          <div className="seenro-scene-node seenro-node-two" />
+          <div className="seenro-scene-node seenro-node-three" />
+        </div>
+
+        <div className="seenro-hero-bottom">
+          <span>01 — A NEW DIGITAL FOUNDATION</span>
+          <a href="#vision">SCROLL TO EXPLORE ↓</a>
+        </div>
+      </section>
+
+      <section className="seenro-section" id="vision" data-seenro-reveal>
+        <div className="seenro-tag">01 / THE OPPORTUNITY</div>
+
+        <h2>
+          The future is digital.
+          <br />
+          <span className="seenro-muted">
+            Everyone should have
+          </span>
+          <br />
+          the power to build it.
+        </h2>
+
+        <p className="seenro-copy">
+          Technology is transforming how the world lives, works
+          and creates opportunities. But building and owning
+          digital products should not be limited by complexity,
+          inaccessible infrastructure or unnecessary technical
+          barriers.
+        </p>
+
+        <p className="seenro-copy">
+          We believe everyone deserves the opportunity to
+          participate in the digital economy and turn their
+          ideas into something real.
+        </p>
+      </section>
+
+      <section className="seenro-section seenro-dark" data-seenro-reveal>
+        <div className="seenro-tag">OUR BELIEF</div>
+
+        <h2>
+          Foundations,
+          <br />
+          <span className="seenro-blue">not patchwork.</span>
+        </h2>
+
+        <p className="seenro-copy">
+          We&apos;re building the underlying technology, infrastructure
+          and intelligent tools that make digital innovation
+          possible.
+        </p>
+      </section>
+
+      <section className="seenro-section" id="mission" data-seenro-reveal>
+        <div className="seenro-tag">02 / OUR MISSION</div>
+
+        <h2>
+          Empowering everyone
+          <br />
+          to <span className="seenro-blue">build, launch</span>
+          <br />
+          and own their digital future.
+        </h2>
+
+        <p className="seenro-copy">
+          Our mission is to make foundational technology
+          infrastructure and intelligent digital tools accessible,
+          empowering individuals, developers, entrepreneurs,
+          businesses and institutions to create, manage and
+          control their own digital products and operations.
+        </p>
+      </section>
+
+      <section className="seenro-section" data-seenro-reveal>
+        <div className="seenro-tag">03 / OUR PHILOSOPHY</div>
+
+        <h2>
+          Four principles.
+          <br />
+          One direction.
+        </h2>
+
+        <p className="seenro-copy">
+          Everything we build is guided by one fundamental
+          belief: people should have the freedom and ability
+          to create and control their digital future.
+        </p>
+
+        <div className="seenro-philosophy">
+          {principles.map((item) => (
+            <article className="seenro-pillar" data-seenro-reveal key={item.number}>
+              <small>{item.number} / PRINCIPLE</small>
+              <h3>{item.title}.</h3>
+              <p>{item.description}</p>
             </article>
           ))}
         </div>
       </section>
 
-      {/* FOUNDATIONS */}
-      <section className="overflow-hidden bg-[#10251c] text-white">
-        <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-10 lg:py-32">
-          <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
-            <div>
-              <p className="mb-5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#80d6a8]">
-                Foundations, not patchwork
-              </p>
-              <h2 className="text-4xl font-black leading-tight tracking-[-0.06em] text-white sm:text-6xl">
-                Build on stronger foundations.
-              </h2>
-              <p className="mt-7 max-w-lg text-base leading-8 text-[#c0d1c7]">
-                We believe the next generation of digital products should be
-                built on dependable foundations, with greater control,
-                flexibility and room to grow.
-              </p>
-              <div className="mt-9">
-                <ActionLink href="/solutions">Explore our approach</ActionLink>
+      <section className="seenro-section seenro-products" id="products" data-seenro-reveal>
+        <div className="seenro-tag">04 / WHAT WE&apos;RE BUILDING</div>
+
+        <h2>
+          Technology for
+          <br />
+          <span className="seenro-blue">what comes next.</span>
+        </h2>
+
+        <p className="seenro-copy">
+          We&apos;re developing foundational infrastructure and
+          intelligent tools to make building digital products
+          more accessible.
+        </p>
+
+        <div className="seenro-product-grid">
+          {products.map((product) => (
+            <article className="seenro-product" data-seenro-reveal key={product.number}>
+              <div className="seenro-tag">
+                {product.number} / {product.category}
               </div>
-            </div>
 
-            <div className="grid gap-5 sm:grid-cols-2">
-              {principles.map((item, index) => (
-                <div
-                  key={item.title}
-                  className={`rounded-2xl border border-white/10 bg-white/[0.05] p-7 ${
-                    index === 2 ? "sm:col-span-2" : ""
-                  }`}
-                >
-                  <span className="text-xs font-bold tracking-[0.16em] text-[#80d6a8]">
-                    0{index + 1}
-                  </span>
-                  <h3 className="mt-5 text-xl font-bold text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-7 text-[#c0d1c7]">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
+              <div className="seenro-product-art">
+                <img src="/seenro-symbol.png" alt="" />
+              </div>
+
+              <h3>{product.name}</h3>
+
+              <p>{product.description}</p>
+
+              <div className="seenro-status">
+                Under development
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
-      {/* WHAT WE ARE BUILDING */}
-      <section className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-10 lg:py-32">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-          <div className="max-w-2xl">
-            <Eyebrow>Our technology direction</Eyebrow>
-            <h2 className="text-4xl font-black tracking-[-0.06em] text-[#14251e] sm:text-5xl">
-              Building tools for what comes next.
-            </h2>
-            <p className="mt-6 text-lg leading-8 text-[#63736a]">
-              Our work focuses on foundational technology, digital products
-              and responsible innovation.
-            </p>
-          </div>
-          <Link
-            href="/solutions"
-            className="text-sm font-bold text-[#087c54] hover:underline"
-          >
-            Explore all solutions →
-          </Link>
-        </div>
+      <section className="seenro-section" data-seenro-reveal>
+        <div className="seenro-tag">05 / OUR BIGGER PICTURE</div>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          <div className="rounded-3xl border border-[#e4ebe6] bg-[#f7f9f7] p-7 sm:p-10">
-            <StatusBadge>Under development</StatusBadge>
-            <h3 className="mt-7 text-3xl font-black tracking-[-0.05em] text-[#14251e]">
-              SEENRO Core
-            </h3>
-            <p className="mt-5 max-w-xl leading-8 text-[#63736a]">
-              Our foundational backend and developer infrastructure
-              direction, designed to help builders create and operate
-              digital products with greater independence.
-            </p>
-            <Link
-              href="/core"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#087c54]"
-            >
-              Discover SEENRO Core <span aria-hidden="true">→</span>
-            </Link>
-          </div>
+        <h2>
+          Building for Africa.
+          <br />
+          <span className="seenro-blue">
+            Thinking beyond borders.
+          </span>
+        </h2>
 
-          <div className="rounded-3xl border border-[#e4ebe6] bg-[#f7f9f7] p-7 sm:p-10">
-            <StatusBadge>In development</StatusBadge>
-            <h3 className="mt-7 text-3xl font-black tracking-[-0.05em] text-[#14251e]">
-              AI &amp; digital creation
-            </h3>
-            <p className="mt-5 max-w-xl leading-8 text-[#63736a]">
-              Exploring AI-powered tools that can make building digital
-              experiences more accessible and help turn ideas into useful
-              products.
-            </p>
-            <Link
-              href="/security-ai"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#087c54]"
-            >
-              Explore our AI direction <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
+        <p className="seenro-copy">
+          We envision an Africa where individuals, entrepreneurs,
+          developers and organizations have access to the
+          technology and infrastructure needed to innovate,
+          compete and participate in the global digital economy.
+        </p>
       </section>
 
-      {/* CLOSING */}
-      <section className="bg-[#edf5ef]">
-        <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-10 lg:py-32">
-          <div className="max-w-4xl">
-            <Eyebrow>Building the future together</Eyebrow>
-            <h2 className="text-4xl font-black leading-tight tracking-[-0.065em] text-[#14251e] sm:text-6xl">
-              The future is built by those who make it possible.
-            </h2>
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-[#63736a]">
-              We believe Africa&apos;s digital future should be shaped by
-              people with the tools, knowledge and freedom to build.
-              We are working toward that future.
-            </p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <ActionLink href="/contact">Connect with SEENRO</ActionLink>
-              <ActionLink href="/about" secondary>
-                Learn about our vision
-              </ActionLink>
-            </div>
-          </div>
-        </div>
+      <section className="seenro-section seenro-dark seenro-closing" id="contact" data-seenro-reveal>
+        <div className="seenro-tag">06 / THE FUTURE STARTS HERE</div>
+
+        <h2>
+          Your ideas deserve
+          <br />
+          the right <span className="seenro-blue">foundations.</span>
+        </h2>
+
+        <p>
+          Join us in building a future where everyone has
+          the tools and freedom to create something meaningful.
+        </p>
+
+        <a href="mailto:hello@seenrotech.com" className="seenro-button">
+          Get in touch ↗
+        </a>
       </section>
-    </main>
+</div>
   );
 }

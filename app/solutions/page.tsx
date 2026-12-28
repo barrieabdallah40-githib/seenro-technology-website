@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import {
   ActionLink,
   Card,
@@ -196,7 +195,7 @@ export default function SolutionsPage() {
         </div>
 
         <p className="mt-8 max-w-3xl text-sm leading-7 text-[#718078]">
-          These areas describe SEENRO's development direction. Individual
+          These areas describe SEENRO&apos;s development direction. Individual
           products and capabilities are not necessarily available yet.
         </p>
       </section>
@@ -211,7 +210,7 @@ export default function SolutionsPage() {
               </h2>
               <p className="mt-6 leading-8 text-[#63736a]">
                 Our ambition is to make useful technology more accessible to
-                the people and organisations creating Africa's future.
+                the people and organisations creating Africa&apos;s future.
               </p>
             </div>
 
