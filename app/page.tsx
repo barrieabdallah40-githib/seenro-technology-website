@@ -4,7 +4,7 @@ import SeenroMotion from "@/components/seenro-motion";
 export const metadata: import("next").Metadata = {
   title: "SEENRO | Building the Foundations of a Digital Future",
   description:
-    "SEENRO Technology is building foundational cloud infrastructure, developer tools and AI-powered digital products to make technology more accessible across Africa.",
+    "SEENRO Technology is developing foundational infrastructure and developer tools to make building and owning digital products more accessible across Africa.",
   alternates: {
     canonical: "/",
   },
@@ -58,7 +58,7 @@ const products = [
 
 export default function Home() {
   return (
-    <div className="seenro-home">
+    <main className="seenro-home">
       <SeenroMotion />
 <section className="seenro-hero" id="home">
         <div className="seenro-hero-content">
@@ -76,9 +76,7 @@ export default function Home() {
           </h1>
 
           <p className="seenro-hero-description">
-            The technology, infrastructure and intelligent tools
-            empowering people and organizations to build, launch
-            and control their digital future.
+            We&apos;re developing the foundational technology, infrastructure and intelligent tools to help people and organizations build, launch and control their digital future.
           </p>
 
           <div className="seenro-actions">
@@ -320,6 +318,6 @@ export default function Home() {
           Get in touch ↗
         </a>
       </section>
-</div>
+</main>
   );
 }

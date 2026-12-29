@@ -11,6 +11,23 @@ export const metadata: Metadata = {
   },
   description:
     "SEENRO Technology is an independent technology company building foundational infrastructure, developer tools and digital products.",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SEENRO Technology",
+    description:
+      "Foundational infrastructure, developer tools and digital products from Sierra Leone.",
+  },
   openGraph: {
     type: "website",
     siteName: "SEENRO Technology",
@@ -39,7 +56,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <SiteHeader />
-        <main>{children}</main>
+        {children}
         <SiteFooter />
       </body>
     </html>

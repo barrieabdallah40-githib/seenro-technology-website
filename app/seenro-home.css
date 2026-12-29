@@ -154,7 +154,7 @@
   letter-spacing: -3px;
 }
 
-.seenro-muted { color: #8492a6; }
+.seenro-muted { color: #59677b; }
 
 .seenro-copy {
   max-width: 650px;
@@ -233,7 +233,7 @@
 .seenro-product h3 { font-size: 28px; }
 .seenro-product p { color: #667489; font-size: 14px; line-height: 1.8; }
 
-.seenro-status { color: #718096; font-size: 11px; }
+.seenro-status { color: #59677b; font-size: 11px; }
 .seenro-status::before { content: "●"; color: #1479ed; margin-right: 8px; }
 
 .seenro-closing { text-align: center; padding: 120px 9%; }
@@ -246,7 +246,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 20px;
-  color: #778397;
+  color: #59677b;
   font-size: 12px;
 }
 
@@ -289,7 +289,7 @@
   gap: 12px;
   flex-wrap: wrap;
   margin-top: 65px;
-  color: #71839b;
+  color: #59677b;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -303,7 +303,7 @@
   display: flex;
   justify-content: space-between;
   gap: 15px;
-  color: #73849b;
+  color: #59677b;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 1px;
