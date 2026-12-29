@@ -162,3 +162,26 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* SEENRO DARK SECTION CONTRAST FIX */
+
+/* Keep headings readable on dark homepage sections. */
+.seenro-home .seenro-dark :is(h1, h2, h3, h4, h5, h6) {
+  color: #f8fbff !important;
+}
+
+/* Maintain readable supporting text on dark backgrounds. */
+.seenro-home .seenro-dark :is(p, li, small, .seenro-muted) {
+  color: #cbd5e1 !important;
+}
+
+/* Preserve the blue accent with clear contrast on navy. */
+.seenro-home .seenro-dark .seenro-blue {
+  color: #3b91ff !important;
+}
+
+/* Keep the dark-section labels visibly blue. */
+.seenro-home .seenro-dark .seenro-tag,
+.seenro-home .seenro-dark .seenro-eyebrow {
+  color: #4298ff !important;
+}
